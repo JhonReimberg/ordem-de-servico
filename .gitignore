@@ -1,0 +1,18 @@
+bin/
+obj/
+node_modules/
+dist/
+*.user
+.vs/
+.vscode/
+.idea/
+.env
+appsettings.Development.json
+TestResults/
+# Data Protection keys (sign the login cookies)
+keys/
+
+# Local assistant files
+CLAUDE.md
+CLAUDE.local.md
+.claude/
